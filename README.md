@@ -1,5 +1,7 @@
 # Generator danych testowych
 
+> 🇬🇧 A Windows tool with a browser form and a CLI that generates synthetic Polish personal data (JSON, CSV) for software testing; the documentation below is in Polish.
+
 Generator danych testowych to narzędzie zbudowane podczas warsztatu **Tester z AI. Zbuduj własne narzędzie QA**.
 Tworzy pliki z syntetycznymi polskimi danymi osobowymi do testów: poprawne rekordy, wartości graniczne,
 brakujące pola, błędne wartości, duplikaty i nietypowe znaki.
@@ -224,3 +226,9 @@ Specjalizuje się w testach automatycznych (Playwright, TypeScript) i praktyczny
 ## Wykorzystanie
 
 Generator danych testowych jest przeznaczony do celów edukacyjnych, warsztatowych i do pracy z danymi testowymi.
+
+---
+
+## Licencja
+
+Projekt jest dostępny na [licencji MIT](./LICENSE).
